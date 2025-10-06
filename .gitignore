@@ -1,0 +1,10 @@
+*.png
+*.docx
+*.pdf
+*.xlsx
+*.jpg
+*.jpeg
+jigsaw-unintended-bias-in-toxicity-classification/
+*.bin
+*.pth
+*.pt
